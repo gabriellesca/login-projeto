@@ -81,7 +81,7 @@ cd login-projeto
 
 **Credenciais de teste:**
 ```
-Usuário: gabi
+Usuário: admin
 Senha:   123
 ```
 
